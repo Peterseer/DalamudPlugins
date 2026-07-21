@@ -24,5 +24,28 @@
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false
+  },
+  {
+    "Author": "Simulant",
+    "Name": "Simulant Moodles Bridge",
+    "InternalName": "Simulant.MoodlesBridge",
+    "Punchline": "将 ACT Simulant 的本地状态转发给 Moodles",
+    "Description": "ACT 版 Simulant 的卫月伴生桥接器。通过本机命名管道接收状态请求，并转发到 Moodles IPC；不加载副本预设，也不执行机制时间轴。",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "simulant",
+      "moodles",
+      "bridge"
+    ],
+    "DalamudApiLevel": 15,
+    "LastUpdate": 1784615861,
+    "DownloadCount": 0,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Peterseer/DalamudPlugins/main/Simulant.MoodlesBridge/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Peterseer/DalamudPlugins/main/Simulant.MoodlesBridge/latest.zip",
+    "AssemblyVersion": "0.1.4.0",
+    "RepoUrl": "https://github.com/Peterseer/DalamudPlugins",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false
   }
 ]
